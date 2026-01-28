@@ -1,0 +1,11 @@
+# .NET
+bin/
+obj/
+
+# Environment files
+appsettings.Development.json
+.env
+
+# OS
+.vs/
+

@@ -1,0 +1,6 @@
+@ResumeJobProject_HostAddress = http://localhost:5047
+
+GET {{ResumeJobProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

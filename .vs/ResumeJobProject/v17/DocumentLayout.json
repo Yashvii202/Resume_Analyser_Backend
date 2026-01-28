@@ -1,0 +1,565 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\models\\gemini\\geminianalysisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:models\\gemini\\geminianalysisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\controllers\\resumecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:controllers\\resumecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\controllers\\resumeanalysiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:controllers\\resumeanalysiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\models\\resume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:models\\resume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\services\\resumetextextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:services\\resumetextextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\services\\iresumetextextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:services\\iresumetextextractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\services\\igeminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:services\\igeminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\models\\gemini\\geminirequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:models\\gemini\\geminirequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\models\\gemini\\geminiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:models\\gemini\\geminiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\models\\jobapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:models\\jobapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\models\\resumeanalysis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:models\\resumeanalysis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\dtos\\analysisdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:dtos\\analysisdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\controllers\\jobcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:controllers\\jobcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\dtos\\resumedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:dtos\\resumedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\validators\\studentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:validators\\studentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\validators\\updatejobapplicationstatusvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:validators\\updatejobapplicationstatusvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\validators\\hrprofilevaidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:validators\\hrprofilevaidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\validators\\jobpostvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:validators\\jobpostvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\validators\\resumeuploadvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:validators\\resumeuploadvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\validators\\uservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:validators\\uservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\controllers\\jobapplicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:controllers\\jobapplicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\controllers\\studentprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:controllers\\studentprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\dtos\\applicationdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:dtos\\applicationdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\dtos\\jobdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:dtos\\jobdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\models\\hrprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:models\\hrprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\controllers\\hrprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:controllers\\hrprofilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\models\\studentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:models\\studentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\models\\resumejobcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:models\\resumejobcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|d:\\sem_6\\adn\\project\\resumejobproject\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAEFB64A-5C5C-4911-8408-8B39A48CEAC3}|ResumeJobProject.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GeminiService.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Services\\GeminiService.cs",
+              "RelativeDocumentMoniker": "Services\\GeminiService.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Services\\GeminiService.cs",
+              "RelativeToolTip": "Services\\GeminiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T05:44:23.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowC8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T02:58:13.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResumeController.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\ResumeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ResumeController.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\ResumeController.cs",
+              "RelativeToolTip": "Controllers\\ResumeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:51:42.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T13:51:41.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Resume.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\Resume.cs",
+              "RelativeDocumentMoniker": "Models\\Resume.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\Resume.cs",
+              "RelativeToolTip": "Models\\Resume.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:22:14.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResumeAnalysisController.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\ResumeAnalysisController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ResumeAnalysisController.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\ResumeAnalysisController.cs",
+              "RelativeToolTip": "Controllers\\ResumeAnalysisController.cs",
+              "ViewState": "AgIAAAkAAABAMzMzMzMvwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:51:38.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GeminiAnalysisResult.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\Gemini\\GeminiAnalysisResult.cs",
+              "RelativeDocumentMoniker": "Models\\Gemini\\GeminiAnalysisResult.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\Gemini\\GeminiAnalysisResult.cs",
+              "RelativeToolTip": "Models\\Gemini\\GeminiAnalysisResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T05:56:46.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IGeminiService.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Services\\IGeminiService.cs",
+              "RelativeDocumentMoniker": "Services\\IGeminiService.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Services\\IGeminiService.cs",
+              "RelativeToolTip": "Services\\IGeminiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T05:45:29.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IResumeTextExtractor.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Services\\IResumeTextExtractor.cs",
+              "RelativeDocumentMoniker": "Services\\IResumeTextExtractor.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Services\\IResumeTextExtractor.cs",
+              "RelativeToolTip": "Services\\IResumeTextExtractor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:08:38.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResumeTextExtractor.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Services\\ResumeTextExtractor.cs",
+              "RelativeDocumentMoniker": "Services\\ResumeTextExtractor.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Services\\ResumeTextExtractor.cs",
+              "RelativeToolTip": "Services\\ResumeTextExtractor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:09:02.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GeminiRequest.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\Gemini\\GeminiRequest.cs",
+              "RelativeDocumentMoniker": "Models\\Gemini\\GeminiRequest.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\Gemini\\GeminiRequest.cs",
+              "RelativeToolTip": "Models\\Gemini\\GeminiRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:01:23.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GeminiResponse.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\Gemini\\GeminiResponse.cs",
+              "RelativeDocumentMoniker": "Models\\Gemini\\GeminiResponse.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\Gemini\\GeminiResponse.cs",
+              "RelativeToolTip": "Models\\Gemini\\GeminiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T16:01:46.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Job.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\Job.cs",
+              "RelativeDocumentMoniker": "Models\\Job.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\Job.cs",
+              "RelativeToolTip": "Models\\Job.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T02:59:00.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "JobApplication.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\JobApplication.cs",
+              "RelativeDocumentMoniker": "Models\\JobApplication.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\JobApplication.cs",
+              "RelativeToolTip": "Models\\JobApplication.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowA0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:13:50.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AnalysisDtos.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\DTOs\\AnalysisDtos.cs",
+              "RelativeDocumentMoniker": "DTOs\\AnalysisDtos.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\DTOs\\AnalysisDtos.cs",
+              "RelativeToolTip": "DTOs\\AnalysisDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:00:35.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ResumeAnalysis.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\ResumeAnalysis.cs",
+              "RelativeDocumentMoniker": "Models\\ResumeAnalysis.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\ResumeAnalysis.cs",
+              "RelativeToolTip": "Models\\ResumeAnalysis.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:05:21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JobController.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\JobController.cs",
+              "RelativeDocumentMoniker": "Controllers\\JobController.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\JobController.cs",
+              "RelativeToolTip": "Controllers\\JobController.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAgwIkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:51:44.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ResumeDtos.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\DTOs\\ResumeDtos.cs",
+              "RelativeDocumentMoniker": "DTOs\\ResumeDtos.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\DTOs\\ResumeDtos.cs",
+              "RelativeToolTip": "DTOs\\ResumeDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:01:20.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "JobPostValidator.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Validators\\JobPostValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\JobPostValidator.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Validators\\JobPostValidator.cs",
+              "RelativeToolTip": "Validators\\JobPostValidator.cs",
+              "ViewState": "AgIAAAEAAAAANDMzMzMLwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T16:34:41.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ResumeUploadValidator.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Validators\\ResumeUploadValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\ResumeUploadValidator.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Validators\\ResumeUploadValidator.cs",
+              "RelativeToolTip": "Validators\\ResumeUploadValidator.cs",
+              "ViewState": "AgIAAAoAAACA//////8PwBUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T02:47:46.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StudentValidator.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Validators\\StudentValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\StudentValidator.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Validators\\StudentValidator.cs",
+              "RelativeToolTip": "Validators\\StudentValidator.cs",
+              "ViewState": "AgIAAAoAAACAZmZmZmYswBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:57:23.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UpdateJobApplicationStatusValidator.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Validators\\UpdateJobApplicationStatusValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\UpdateJobApplicationStatusValidator.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Validators\\UpdateJobApplicationStatusValidator.cs",
+              "RelativeToolTip": "Validators\\UpdateJobApplicationStatusValidator.cs",
+              "ViewState": "AgIAAAcAAACgmZmZmZkhwBMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T02:58:56.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HRProfileVaidator.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Validators\\HRProfileVaidator.cs",
+              "RelativeDocumentMoniker": "Validators\\HRProfileVaidator.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Validators\\HRProfileVaidator.cs",
+              "RelativeToolTip": "Validators\\HRProfileVaidator.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T16:06:43.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserValidator.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Validators\\UserValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\UserValidator.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Validators\\UserValidator.cs",
+              "RelativeToolTip": "Validators\\UserValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T02:42:26.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "JobApplicationController.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\JobApplicationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\JobApplicationController.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\JobApplicationController.cs",
+              "RelativeToolTip": "Controllers\\JobApplicationController.cs",
+              "ViewState": "AgIAABUAAAAAmZmZmZkdwHQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:51:49.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StudentProfileController.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\StudentProfileController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StudentProfileController.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\StudentProfileController.cs",
+              "RelativeToolTip": "Controllers\\StudentProfileController.cs",
+              "ViewState": "AgIAABcAAACAmZmZmZkpwCMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T03:41:59.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ApplicationDtos.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\DTOs\\ApplicationDtos.cs",
+              "RelativeDocumentMoniker": "DTOs\\ApplicationDtos.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\DTOs\\ApplicationDtos.cs",
+              "RelativeToolTip": "DTOs\\ApplicationDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T15:00:41.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "JobDtos.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\DTOs\\JobDtos.cs",
+              "RelativeDocumentMoniker": "DTOs\\JobDtos.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\DTOs\\JobDtos.cs",
+              "RelativeToolTip": "DTOs\\JobDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T16:30:38.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "StudentProfile.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\StudentProfile.cs",
+              "RelativeDocumentMoniker": "Models\\StudentProfile.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\StudentProfile.cs",
+              "RelativeToolTip": "Models\\StudentProfile.cs",
+              "ViewState": "AgIAADwAAAAAOjMzMzMPwHwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:33:16.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "HRProfileController.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\HRProfileController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HRProfileController.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\HRProfileController.cs",
+              "RelativeToolTip": "Controllers\\HRProfileController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAkwFQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T02:56:07.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ResumeJobContext.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\ResumeJobContext.cs",
+              "RelativeDocumentMoniker": "Models\\ResumeJobContext.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\ResumeJobContext.cs",
+              "RelativeToolTip": "Models\\ResumeJobContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T03:43:48.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HRProfile.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\HRProfile.cs",
+              "RelativeDocumentMoniker": "Models\\HRProfile.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\HRProfile.cs",
+              "RelativeToolTip": "Models\\HRProfile.cs",
+              "ViewState": "AgIAAC4AAAAAmpmZmZk2wE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T02:56:37.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:58:11.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\SEM_6\\ADN\\Project\\ResumeJobProject\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAACkAAAAAzczMzMwkwCIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:32:37.451Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
